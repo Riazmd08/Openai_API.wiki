@@ -1,0 +1,9 @@
+Open ai Api key
+
+View
+
+sk-ePHVCnPCN40EvihEMEgZT3B1bkFJ2cT0v1UPXTECAFNvFVAC
+
+NEW KEY:
+
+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
